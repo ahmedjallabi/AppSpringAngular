@@ -1,0 +1,12 @@
+**/target/
+**/dist/
+**/.angular/
+**/.idea/
+**/*.iml
+**/.vscode/
+**/node_modules/
+**/.DS_Store
+**/*.log
+**/.env
+**/coverage/
+
